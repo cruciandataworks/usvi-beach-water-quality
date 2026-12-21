@@ -592,3 +592,6 @@ report_date,url,sha256,bytes,usvi_points,status,fetched_at_utc
 20261215,https://cwcgom.aoml.noaa.gov/SIR/KMZ/sargassum_risk_20261215.kmz,08524a4689cf2925cab72e84f7e762e38814a0e8c204b5caa73b034d60003adc,1549584,2087,saved,2026-12-16T22:44
 20261216,https://cwcgom.aoml.noaa.gov/SIR/KMZ/sargassum_risk_20261216.kmz,f15d70c01dba9afd1f328be4bb51a8b55e1630e8157506915250be41e5ee9ce7,1554277,2087,saved,2026-12-17T19:54
 20261217,https://cwcgom.aoml.noaa.gov/SIR/KMZ/sargassum_risk_20261217.kmz,e710b0c42e94a8d9417aaa72d40294b915fd3792ec23453e987758e1478356f7,1554173,2087,saved,2026-12-19T13:31
+20261218,https://cwcgom.aoml.noaa.gov/SIR/KMZ/sargassum_risk_20261218.kmz,031de4176d595b22491a3db6a8552e98ef0b3710fc08f32db1ccc43c8bed2531,1553243,2087,saved,2026-12-21T22:42
+20261219,https://cwcgom.aoml.noaa.gov/SIR/KMZ/sargassum_risk_20261219.kmz,2bf47a74b98bb36f4acb16f9a5c87778d73ab38fa2de18735b83aadc00d75b84,1525690,2087,saved,2026-12-21T22:42
+20261220,https://cwcgom.aoml.noaa.gov/SIR/KMZ/sargassum_risk_20261220.kmz,0ec649f22ec2a8fca780ab1e8f7fac11da87d150cf0c4ac9e61e26741e3b8dfd,1546611,2087,saved,2026-12-21T22:42
